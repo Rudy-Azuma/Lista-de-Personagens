@@ -15,7 +15,7 @@ Depois execute o seguinte comando: `python3 main.py`.
 <img width="750" height="572" alt="Captura de tela de 2026-12-08 10-45-05" src="https://github.com/user-attachments/assets/5ddc872d-a38f-4cca-95f9-ddb4d178e9aa" />
 
 #### Adicionar
-Digitando 1 você pode adicionar um novo personagem a lista.
+Digitando 1 você pode adicionar um novo personagem a lista do .txt, caso o .txt não exista ele cria um.
 
 <img width="750" height="572" alt="image" src="https://github.com/user-attachments/assets/6f9eae70-5ded-43cc-9e20-e19a7c6c37aa" />
 
@@ -45,3 +45,54 @@ a- É usado para adicionar algo. Usei na parte de adicionar um personagem, ele f
 w- Se usa para escrever e substituir o que já tinha escrito.
 
 r+- é usado para ler e escrever, da para usar caso você queira ler um arquivo de texto e substituir uma parte especifica daquele arquivo.
+
+
+# English
+
+## Character List
+A simple program I made for practice. It creates a `.txt` file containing a list of characters.
+
+### Requirements
+Only Python 3 needs to be installed; no additional dependencies are required.
+
+### Running the Program
+To run the program, open a terminal in the folder containing the `main.py` and `ManipularLista.py` files.
+Then run the following command: `python3 main.py`.
+
+### Features
+
+<img width="750" height="572" alt="Screenshot from 2026-12-08 10-45-05" src="https://github.com/user-attachments/assets/5ddc872d-a38f-4cca-95f9-ddb4d178e9aa" />
+
+#### Add
+Type `1` to add a new character to the `.txt` file. If the `.txt` file does not exist, the program creates one.
+
+<img width="750" height="572" alt="image" src="https://github.com/user-attachments/assets/6f9eae70-5ded-43cc-9e20-e19a7c6c37aa" />
+
+The program then asks whether you want to add another character. Type `N` or `n` to return to the main menu, or `S` to enter another character's name.
+
+#### Display
+Type `2` to display the list of characters added so far.
+
+<img width="750" height="896" alt="image" src="https://github.com/user-attachments/assets/3bb9a02c-aaeb-4d81-8963-81decf2a5fca" />
+
+The program then asks whether you want to display the list. If you type `n` or any other character, it returns to the main menu.
+If you choose `S`, it asks how many characters you want to display. Enter `0` to display all of them. After displaying the list, the program returns to the main menu.
+
+<img width="495" height="313" alt="image" src="https://github.com/user-attachments/assets/5614ad1d-fe7a-4b24-bb19-da6e5050600f" />
+
+Option `3` simply exits the program.
+
+### What I Learned (Main Takeaways)
+#### Reading and Editing Files
+I learned how to read and edit files using `with` and the file modes `r`, `w`, `a`, and `r+`.
+The `with` statement is better for handling files because it opens the file and then closes it automatically. This prevents files from being left open if I forget to use `.close()` or if an error occurs in the code.
+
+`r` — Used only to read files. I used it to list the characters:
+`with open('personagens.txt', 'r', encoding='utf-8') as personagens:`
+
+`a` — Used to append something to a file. I used it when adding a character. It adds the new character to the end of the text without replacing anything:
+`with open('personagens.txt', 'a', encoding='utf-8') as personagens:`
+
+`w` — Used to write to a file, replacing any content that was already there.
+
+`r+` — Used to read and write. It can be useful when you want to read a text file and replace a specific part of it.
