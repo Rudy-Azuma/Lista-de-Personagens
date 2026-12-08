@@ -8,7 +8,7 @@ Um programa simples que fiz para praticar, ele cria uma lista em .txt de persona
 
 ### Executar
 Para executar, abra o terminal na pasta onde estão os arquivos "main.py" e "ManipularLista.py".
-Depois execute o seguinte comando: ´python3 main.py´.
+Depois execute o seguinte comando: `python3 main.py`.
 
 ### Funcionalidades
 
@@ -32,3 +32,16 @@ Caso escolha "S" ele te pergunta quantos personagens você quer exibir, se digit
 <img width="495" height="313" alt="image" src="https://github.com/user-attachments/assets/5614ad1d-fe7a-4b24-bb19-da6e5050600f" />
 
 A opção 3 apenas fecha o programa.
+
+### O que aprendi (principais pontos)
+#### Ler e editar arquivos
+Aprendi a ler e editar arquivos usando o _with_ e os comandos _r, w, a, r+_
+O _with_ é melhor para manipular arquivos pois ele abre e já fecha o arquivo, impedindo que arquivos fiquem abertos caso eu esqueça de usar o `.close()` ou dê algum erro no código.
+
+r- É usado para apenas ler os arquivos, usei ele para listar os personagens: `with open('personagens.txt', 'r', encoding='utf-8') as personagens:`
+
+a- É usado para adicionar algo. Usei na parte de adicionar um personagem, ele faz com que o novo personagem seja adicionado no fim do texto sem substituir nada. `with open('personagens.txt', 'a', encoding='utf-8') as personagens:`
+
+w- Se usa para escrever e substituir o que já tinha escrito.
+
+r+- é usado para ler e escrever, da para usar caso você queira ler um arquivo de texto e substituir uma parte especifica daquele arquivo.
